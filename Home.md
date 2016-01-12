@@ -1,1 +1,1 @@
-Welcome to the emacs-clojure-vagrant [Wiki](wiki)!
+[Welcome](welcome) to the emacs-clojure-vagrant [Wiki](wiki)!
